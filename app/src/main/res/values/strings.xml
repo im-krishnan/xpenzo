@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">xpenzo</string>
+    <string name="terms_and_conditions_text">
+1. Introduction
+By downloading, accessing, or using this application (“App”), you agree to these Terms and Conditions (“Terms”). If you do not agree, do not use the App. These Terms may be updated from time to time; continued use after changes means you accept the updated Terms.
+
+2. License to Use
+You are granted a limited, non-exclusive, non-transferable license to use the App for personal, non-commercial purposes. You may not distribute, copy, reverse engineer, or create derivative works from any part of the App.
+
+3. User Registration and Account Security
+You may need to register or provide data (such as via Google login) to use some features.
+You are responsible for maintaining the confidentiality of your credentials and activities within your account.
+
+4. Acceptable Use and User Conduct
+You agree to use the App in compliance with all applicable laws and only for lawful purposes related to personal finance management.
+You must not use the App to spam, transmit malicious code, or attempt to hack, disrupt, or overload the App’s infrastructure.
+
+5. Data Privacy and Security
+Please read our separate Privacy Policy explaining how your information is collected, used, and shared.
+By using the App, you consent to the collection, storage, and processing of your data for app functionality, analytics, personalization, and security purposes. Your data may be stored on secure third-party services (e.g., Google, cloud hosting).
+
+6. Payment (If Applicable)
+If you choose a paid or premium service, payment terms and pricing will be clearly displayed before purchase.
+All payments are non-refundable unless required by law or stated otherwise. You are responsible for taxes and transaction fees.
+
+7. Content and Intellectual Property
+All content, trademarks, and logos are property of the App provider, unless otherwise stated.
+You may not copy, alter, or redistribute any intellectual property from the App.
+
+8. Limitation of Liability
+The App is provided “as is.” We make no warranties about the accuracy or completeness of outputs, projections, or recommendations.
+The App is not professional financial advice. You are responsible for your own financial decisions.
+We are not liable for any direct, indirect, incidental, consequential, or punitive damages arising out of your use or inability to use the App.
+
+9. Account Suspension and Termination
+We reserve the right to suspend or terminate accounts that violate these Terms, misrepresent themselves, or attempt to misuse the App in any way.
+
+10. Modifications to App or Terms
+The App provider may update the App, its features, or these Terms at any time. We will notify users of material changes via in-app notifications, email, or our website.
+
+11. Governing Law
+These Terms shall be governed by the laws of the jurisdiction in which the provider operates, unless a different jurisdiction is required by law.
+
+12. Contact
+For any questions regarding these Terms, please contact us via the app or at our official email.
+
+Note:
+You should also provide a clear Privacy Policy alongside your Terms.
+Customize any payment, subscription, account deletion, or insurance clauses if your app implements such features.
+Add a “clickwrap” acceptance checkbox in the registration or sign-in flow to maximize enforceability.
+    </string>
+    <string name="xpenzo">Xpenzo</string>
+    <string name="Xpenzo">Xpenzo\n</string>
+    <string name="menu">menu\n</string>
+
+</resources>
